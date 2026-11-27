@@ -24,7 +24,7 @@ export function App() {
       <Container>
         <form className='form' action='#'>
           <div className='formRow'>
-            <DefaultInput id='menuInput' type='text' />
+            <DefaultInput labelText='Task' id='menuInput' type='text' />
           </div>
 
           <div className='formRow'>
